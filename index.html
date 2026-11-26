@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prince Dominic| Student Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Prince ARVYS Logo" class="logo">
+
+        <h1>PRINCE <span>DOMINIC</span></h1>
+    </a>
+
+    <div class="header-right">
+
+        <div class="date-time">
+            <strong id="clock">00:00:00</strong>
+            <span id="date">Loading date...</span>
+        </div>
+
+        <div class="location-info" id="location">
+            Detecting location...
+        </div>
+
+        <button id="themeToggle" class="theme-btn" type="button">
+            ☀️
+        </button>
+
+    </div>
+
+</header>
+
+
+<nav class="navbar">
+
+    <a href="index.html" class="active">Home</a>
+
+    <a href="register.html">Register Student</a>
+
+    <a href="students.html">View Students</a>
+
+</nav>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <span class="welcome">WELCOME TO</span>
+
+            <h2 id="gggg">STUDENT MANAGEMENT SYSTEM</h2>
+
+            <p>
+                A modern platform for managing student registration,
+                academic records and student information.
+            </p>
+
+            <a href="register.html" class="primary-btn">
+                REGISTER NEW STUDENT
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SLIDESHOW -->
+
+    <section class="slideshow-section">
+
+        <h2>OUR STUDENT COMMUNITY</h2>
+
+        <div class="slideshow">
+
+            <img
+                id="slideImage"
+                src="images/slide1.jpg"
+                alt="Student community"
+            >
+
+            <div class="slide-caption" id="slideCaption">
+                Welcome 🙂
+            </div>
+
+            <button id="prevSlide" class="slide-control prev"
+                    type="button">❮</button>
+
+            <button id="nextSlide" class="slide-control next"
+                    type="button">❯</button>
+
+        </div>
+
+        <div class="slide-dots" id="slideDots"></div>
+
+    </section>
+
+
+    <!-- STATISTICS -->
+
+    <section class="statistics">
+
+        <h2>STUDENT OVERVIEW</h2>
+
+        <div class="stats-grid">
+
+            <div class="stat-card green">
+                <span>🎓</span>
+                <h3 id="totalStudents">0</h3>
+                <p>Total Students</p>
+            </div>
+
+            <div class="stat-card blue">
+                <span>👨</span>
+                <h3 id="maleStudents">0</h3>
+                <p>Male Students</p>
+            </div>
+
+            <div class="stat-card pink">
+                <span>👩</span>
+                <h3 id="femaleStudents">0</h3>
+                <p>Female Students</p>
+            </div>
+
+            <div class="stat-card yellow">
+                <span>🏫</span>
+                <h3 id="totalDepartments">0</h3>
+                <p>Departments</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DEPARTMENT STATISTICS -->
+
+    <section class="department-section">
+
+        <h2>DEPARTMENT STATISTICS</h2>
+
+        <div id="departmentStats" class="department-grid">
+
+            <p>No department records available yet.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIVE STUDENT SEARCH -->
+
+    <section class="home-search">
+
+        <h2>FIND A STUDENT</h2>
+
+        <p>
+            Search using the student's name, registration number,
+            department or faculty.
+        </p>
+
+        <div class="search-wrapper">
+
+            <input
+                type="search"
+                id="homeSearch"
+                placeholder="Start typing student information..."
+                autocomplete="off"
+            >
+
+            <div id="searchResults" class="search-results"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE NAVIGATION BUTTONS -->
+
+    <section class="home-actions">
+
+        <a href="register.html" class="primary-btn">
+            + REGISTER NEW STUDENT
+        </a>
+
+        <a href="students.html" class="secondary-btn">
+            VIEW ALL REGISTERED STUDENTS
+        </a>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <p>
+        © <span id="year"></span> Prince ARVYS Project.
+        All Rights Reserved.
+    </p>
+
+    <p>Student Management System</p>
+
+</footer>
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

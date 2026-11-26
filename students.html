@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registered Students | Prince Dominic</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="brand">
+
+        <img src="images/logo.png" alt="Prince ARVYS Logo" class="logo">
+
+        <h1>PRINCE <span>DOMINIC</span></h1>
+
+    </a>
+
+    <div class="header-right">
+
+        <div class="date-time">
+            <strong id="clock">00:00:00</strong>
+            <span id="date"></span>
+        </div>
+
+        <div class="location-info" id="location">
+            Detecting location...
+        </div>
+
+        <button id="themeToggle" class="theme-btn" type="button">
+            ☀️
+        </button>
+
+    </div>
+
+</header>
+
+
+<nav class="navbar">
+
+    <a href="index.html">Home</a>
+
+    <a href="register.html">Register Student</a>
+
+    <a href="students.html" class="active">View Students</a>
+
+</nav>
+
+
+<main class="page-container">
+
+    <div class="page-heading">
+
+        <h2>REGISTERED STUDENTS</h2>
+
+        <p>View, search, edit and manage student records.</p>
+
+    </div>
+
+
+    <div class="directory-summary">
+
+        <h3>
+            Total Registered Students:
+            <span id="directoryTotal">0</span>
+        </h3>
+
+    </div>
+
+
+    <div class="directory-filters">
+
+        <input
+            type="search"
+            id="directorySearch"
+            placeholder="Search students..."
+        >
+
+        <select id="genderFilter">
+
+            <option value="">All Genders</option>
+
+            <option value="Male">Male</option>
+
+            <option value="Female">Female</option>
+
+        </select>
+
+
+        <input
+            type="text"
+            id="departmentFilter"
+            placeholder="Filter department"
+        >
+
+
+        <select id="levelFilter">
+
+            <option value="">All Levels</option>
+
+            <option value="100">100 Level</option>
+            <option value="200">200 Level</option>
+            <option value="300">300 Level</option>
+            <option value="400">400 Level</option>
+            <option value="500">500 Level</option>
+
+        </select>
+
+    </div>
+
+
+    <div id="studentsList" class="students-grid"></div>
+
+
+    <!-- STUDENT PROFILE MODAL -->
+
+    <div class="profile-modal" id="profileModal">
+
+        <div class="profile-content">
+
+            <button
+                id="closeProfile"
+                class="close-btn"
+                type="button"
+            >×</button>
+
+            <div id="profileDetails"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- EDIT STUDENT MODAL -->
+
+    <div class="profile-modal" id="editModal">
+
+        <div class="profile-content">
+
+            <button
+                id="closeEdit"
+                class="close-btn"
+                type="button"
+            >×</button>
+
+            <h2>EDIT STUDENT INFORMATION</h2>
+
+            <form id="editForm">
+
+                <div class="edit-grid">
+
+                    <div class="form-group">
+                        <label for="editFullName">Full Name</label>
+                        <input id="editFullName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editRegistrationNumber">
+                            Registration Number
+                        </label>
+                        <input id="editRegistrationNumber" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editGender">Gender</label>
+                        <select id="editGender" required>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editDateOfBirth">Date of Birth</label>
+                        <input type="date" id="editDateOfBirth" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editDepartment">Department</label>
+                        <input id="editDepartment" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editFaculty">Faculty</label>
+                        <input id="editFaculty" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editLevel">Level</label>
+                        <select id="editLevel" required>
+                            <option value="100">100 Level</option>
+                            <option value="200">200 Level</option>
+                            <option value="300">300 Level</option>
+                            <option value="400">400 Level</option>
+                            <option value="500">500 Level</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editPhone">Phone</label>
+                        <input type="tel" id="editPhone" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="editEmail">Email</label>
+                        <input type="email" id="editEmail" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="editAddress">Address</label>
+                        <textarea id="editAddress" required></textarea>
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+
+                    <button type="submit" class="primary-btn">
+                        SAVE CHANGES
+                    </button>
+
+                    <button
+                        type="button"
+                        id="cancelEdit"
+                        class="reset-btn"
+                    >
+                        CANCEL
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer>
+
+    <p>
+        © <span id="year"></span> Prince Dominic.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="js/students.js"></script>
+
+</body>
+</html>
